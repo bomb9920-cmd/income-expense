@@ -1,0 +1,13 @@
+{
+  "name": "income-expense",
+  "version": "1.0.0",
+  "description": "Income & Expenses - static web app on Cloudflare with Firebase Auth + Firestore",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --port 8790",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.165.0"
+  }
+}
